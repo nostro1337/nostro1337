@@ -1,18 +1,9 @@
 <div align="center">
 
-  <!-- HEADER BANNER -->
   <p align="center">
-    <img src="./assets/banner.svg" width="100%" alt="Egor Sotnikov - Junior System Administrator" />
+    <img src="./assets/banner.svg" width="100%" alt="Egor Sotnikov — System Administrator" />
   </p>
 
-  <!-- DYNAMIC TERMINAL TITLE -->
-  <p align="center">
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=E6EDF3&center=true&vCenter=true&width=560&lines=Junior+System+Administrator;Continuous+Learner+%26+Tech+Enthusiast;Building+pet-projects+with+AI+Agents;Diving+deep+into+Linux+%26+Networking" alt="Typing Title" />
-    </a>
-  </p>
-
-  <!-- SOCIAL / RECRUITER CONTACTS -->
   <p align="center">
     <a href="https://t.me/nostro1337" target="_blank"><img src="https://img.shields.io/badge/Telegram-21262D?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
     &nbsp;&nbsp;
@@ -25,44 +16,30 @@
 
 ---
 
-### 👋 Привет! Я Егор
+### Привет, я Егор
 
-Начинающий системный администратор (**Junior System Administrator**).  
-GitHub для меня — это **цифровая визитная карточка** и хранилище домашних пет-проектов, лабораторных экспериментов и скриптов автоматизации.
+Системный администратор. Интересуюсь сетями, Linux/Windows-инфраструктурой и автоматизацией — стараюсь разбираться в том, как всё работает на практике, и постоянно расширять технический кругозор.
 
--  **Главная цель:** Быстро учиться, практиковаться и вырасти в сильного, надежного инженера инфраструктуры.
--  **В активном изучении:** Администрирование Linux, командная строка, сетевые службы и базовые сетевые протоколы.
--  **Разработка с ИИ:** Пет-проекты и скрипты автоматизации создаю в тандеме с современными ИИ-агентами, фокусируясь на результате и понимании логики работы.
--  **Home Lab & Практика:** Разворачиваю тестовые стенды и экспериментирую с инструментами на реальных сценариях.
+- **Основной фокус:** поддержка и развитие ИТ-инфраструктуры, сетевые технологии, администрирование Windows Server и Ubuntu Linux.
+- **Практический подход:** поднимаю собственные стенды и VPS, тестирую сетевые сценарии и диагностирую реальные сбои (DNS, маршрутизация, Active Directory, TLS).
+- **Современные инструменты и ИИ:** не позиционирую себя как программиста — свои pet-проекты и утилиты собираю в связке с современными ИИ-агентами, беря на себя инфраструктуру, постановку системных требований, проверку логики и тестирование на живых машинах.
 
 ---
 
-### 🛠 Инструменты и технологии (Использую & Изучаю)
+### С чем работаю и что изучаю
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,linux,bash,powershell,docker,git,github,py,vscode&theme=dark" alt="Skills and Learning Stack" />
-  </a>
-</div>
-
----
-
-### 📊 Активность на GitHub
-
-<div align="center">
-  <!-- STATS CARD -->
-  <a href="https://github.com/nostro1337">
-    <img height="165em" src="https://github-stats-extended.vercel.app/api?username=nostro1337&show_icons=true&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&icon_color=E6EDF3&border_color=30363D&hide_border=false" alt="GitHub Stats" />
-  </a>
-  &nbsp;&nbsp;
-  <!-- STREAK CARD -->
-  <a href="https://github.com/nostro1337">
-    <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=nostro1337&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=E6EDF3&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&hide_border=false" alt="GitHub Streak" />
-  </a>
-</div>
+| Направление | Стек и практика |
+| :--- | :--- |
+| **Windows и корпоративная сеть** | Windows 10/11, Windows Server (Active Directory, GPO, DNS, DHCP, Hyper-V), офисная ЛВС, СКС, PowerShell / WMI |
+| **Linux и сети (VPS / Home Lab)** | Ubuntu Linux, SSH (Ed25519), `systemd`, `Nginx`, `iptables` / NAT, `sysctl`, Let's Encrypt (`acme.sh`), TCP/IP, Split-DNS |
+| **Автоматизация и кругозор** | PowerShell-скрипты диагностики, Git/GitHub, практическое применение ИИ-ассистентов для сборки внутренних утилит и разбора сетевых инцидентов |
 
 ---
 
-<div align="center">
-  <sub><i>Stay curious, automate routine & keep growing!</i></sub>
-</div>
+### Ключевой pet-проект
+
+**[Exilium Switch](https://github.com/nostro1337/Exilium-Switch)** — личная утилита для Windows 10/11 в связке с собственным Ubuntu Linux VPS (`sing-box` / `Wintun`).
+
+- **Серверная часть (моя настройка):** Ubuntu VPS, тюнинг `sysctl` (`BBR + FQ`), `Nginx` TLS reverse proxy, `iptables` NAT Port Hopping, автопродление Let's Encrypt с бесшовным `systemd reload`, SSH Ed25519 и `Fail2ban`.
+- **Клиентские задачи (требования и тесты):** режим «Офис» со Split-Tunneling для сетей Active Directory (прямой доступ к контроллерам домена, локальному DNS и SMB-шарам), failsafe-сброс «залипшего» DNS после сбоев и диагностика 12 параметров рабочей станции.
+- **Формат сборки:** десктопный код клиента написан с помощью ИИ-ассистентов по моим спецификациям и результатам ручного тестирования.
